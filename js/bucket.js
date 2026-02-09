@@ -63,7 +63,7 @@ class Bucket {
       ball.vel.x = Math.abs(ball.vel.x) * RESTITUTION_WALL;
       return;
     }
-  },
+  }
 
   checkCatch(ball) {
     if (this.extremeFever) {
